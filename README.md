@@ -3,8 +3,6 @@
 # ¡Hola! Soy Manuel 👋
 ### Desarrollador de Software | Estudiante de Máster en Desarrollo Full Stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-mart%C3%ADn-rodr%C3%ADguez-69b236235/)
-
 </div>
 
 ---
